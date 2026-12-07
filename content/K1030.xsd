@@ -1,0 +1,1983 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schema xmlns="http://www.w3.org/2001/XMLSchema"
+        xmlns:meta="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
+        xmlns:tns="https://soap.api.nav.gov.hu/definitions/model/2.0/K1030/2.0.0"
+        xmlns:xs="http://www.w3.org/2001/XMLSchema"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        targetNamespace="https://soap.api.nav.gov.hu/definitions/model/2.0/K1030/2.0.0">
+   <import namespace="https://api.nav.gov.hu/definitions/form_xsd_metaschema/1.0"
+           schemaLocation="form_xsd_metaschema.xsd"/>
+   <element name="Doc_K1030"
+            type="tns:Doc_K1030_Type"
+            meta:metaType="DocMetaType">
+      <annotation>
+         <documentation>A biztosító adatszolgáltatása a nyugdíjbiztosítási nyilatkozathoz szükséges igazolás tartalmáról / Insurer's data report on the content of the certificate necessary to the pension insurance declaration</documentation>
+      </annotation>
+   </element>
+   <complexType name="Doc_K1030_Type">
+      <annotation>
+         <documentation>A teljes bizonylat szerkezetet leíró típus</documentation>
+      </annotation>
+      <sequence>
+         <element name="Form_K1030A"
+                  type="tns:Form_K1030A_Type"
+                  minOccurs="1"
+                  maxOccurs="1"
+                  meta:metaType="FormMetaType">
+            <annotation>
+               <documentation>K1030A részbizonylat</documentation>
+            </annotation>
+         </element>
+         <element name="Form_K1030M"
+                  type="tns:Form_K1030M_Type"
+                  minOccurs="1"
+                  maxOccurs="unbounded"
+                  meta:metaType="FormMetaType">
+            <annotation>
+               <documentation>K1030M részbizonylat</documentation>
+            </annotation>
+         </element>
+      </sequence>
+   </complexType>
+   <simpleType name="Enum_K1030A_0A0001F001A">
+      <annotation>
+         <documentation>Enum értékek </documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="H">
+            <annotation>
+               <documentation>H=Helyesbítés</documentation>
+            </annotation>
+         </enumeration>
+      </restriction>
+   </simpleType>
+   <simpleType name="Enum_K1030A_egyseges_orszagnev_magyar_angol_megnevezes_2">
+      <annotation>
+         <documentation>Enum értékek egyseges_orszagnev_magyar_angol_megnevezes mátrix 2. oszlopból.</documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="ANDORRA"/>
+         <enumeration value="EGYESÜLT ARAB EMÍRSÉGEK"/>
+         <enumeration value="AFGANISZTÁN"/>
+         <enumeration value="ANTIGUA"/>
+         <enumeration value="ANGUILLA"/>
+         <enumeration value="ALBÁNIA"/>
+         <enumeration value="ÖRMÉNYORSZÁG"/>
+         <enumeration value="ANGOLA"/>
+         <enumeration value="ANTARKTISZ"/>
+         <enumeration value="ARGENTÍNA"/>
+         <enumeration value="AMERIKAI SZAMOA"/>
+         <enumeration value="AUSZTRIA"/>
+         <enumeration value="AUSZTRÁLIA"/>
+         <enumeration value="ARUBA"/>
+         <enumeration value="AALAND SZIGETEK"/>
+         <enumeration value="AZERBAJDZSÁN"/>
+         <enumeration value="BOSZNIA-HERCEGOVINA"/>
+         <enumeration value="BARBADOS"/>
+         <enumeration value="BANGLADES"/>
+         <enumeration value="BELGIUM"/>
+         <enumeration value="BURKINA FASO"/>
+         <enumeration value="BULGÁRIA"/>
+         <enumeration value="BAHRAIN"/>
+         <enumeration value="BURUNDI"/>
+         <enumeration value="BENIN"/>
+         <enumeration value="SAINT BARTHÉLÉMY"/>
+         <enumeration value="BERMUDA"/>
+         <enumeration value="BRUNEI"/>
+         <enumeration value="BOLÍVIA"/>
+         <enumeration value="BONAIRE"/>
+         <enumeration value="BRAZÍLIA"/>
+         <enumeration value="BAHAMA-SZIGETEK NASSAU"/>
+         <enumeration value="BHUTÁN"/>
+         <enumeration value="BOUVET-SZIGET"/>
+         <enumeration value="BOTSWANA"/>
+         <enumeration value="FEHÉROROSZORSZÁG"/>
+         <enumeration value="BELIZE"/>
+         <enumeration value="KANADA"/>
+         <enumeration value="KÓKUSZ (KEELING)-SZIGETEK"/>
+         <enumeration value="KONGÓI DEMOKRATIKUS KÖZTÁRSASÁG"/>
+         <enumeration value="KÖZÉP-AFRIKAI KÖZTÁRSASÁG"/>
+         <enumeration value="KONGÓ"/>
+         <enumeration value="SVÁJC"/>
+         <enumeration value="ELEFÁNTCSONTPART"/>
+         <enumeration value="COOK-SZIGETEK"/>
+         <enumeration value="CHILE"/>
+         <enumeration value="KAMERUN"/>
+         <enumeration value="KÍNA"/>
+         <enumeration value="KOLUMBIA"/>
+         <enumeration value="COSTA RICA"/>
+         <enumeration value="SZERBIA"/>
+         <enumeration value="MONTENEGRO"/>
+         <enumeration value="KUBA"/>
+         <enumeration value="ZÖLDFOKI KÖZTÁRSASÁG"/>
+         <enumeration value="CURACAO"/>
+         <enumeration value="KARÁCSONY-SZIGET"/>
+         <enumeration value="CIPRUS"/>
+         <enumeration value="CSEHORSZÁG"/>
+         <enumeration value="NÉMETORSZÁG"/>
+         <enumeration value="DZSIBUTI"/>
+         <enumeration value="DÁNIA"/>
+         <enumeration value="DOMINIKA"/>
+         <enumeration value="DOMINIKAI KÖZTÁRSASÁG"/>
+         <enumeration value="ALGÉRIA"/>
+         <enumeration value="EQUADOR"/>
+         <enumeration value="ÉSZTORSZÁG"/>
+         <enumeration value="EGYIPTOM"/>
+         <enumeration value="NYUGAT-SZAHARA"/>
+         <enumeration value="ERITREA"/>
+         <enumeration value="SPANYOLORSZÁG"/>
+         <enumeration value="ETIÓPIA"/>
+         <enumeration value="FINNORSZÁG"/>
+         <enumeration value="FIDZSI-SZIGETEK"/>
+         <enumeration value="FALKLAND-SZIGETEK"/>
+         <enumeration value="MIKRONÉZIA"/>
+         <enumeration value="FAROE SZIGETEK"/>
+         <enumeration value="FRANCIAORSZÁG"/>
+         <enumeration value="FRANCE, METROPOLITAN"/>
+         <enumeration value="GABON"/>
+         <enumeration value="EGYESÜLT KIRÁLYSÁG (NAGY BRITANNIA)"/>
+         <enumeration value="GRENADA"/>
+         <enumeration value="GRÚZIA"/>
+         <enumeration value="FRANCIA GUIANA"/>
+         <enumeration value="GUERNSEY"/>
+         <enumeration value="GHANA"/>
+         <enumeration value="GIBRALTÁR"/>
+         <enumeration value="GRÖNLAND"/>
+         <enumeration value="GAMBIA"/>
+         <enumeration value="GUINEA"/>
+         <enumeration value="GUADELOUPE"/>
+         <enumeration value="EGYENLÍTŐI GUINEA"/>
+         <enumeration value="GÖRÖGORSZÁG"/>
+         <enumeration value="DÉLI-GEORGIA ÉS DÉLI- SANDWICH-SZIGETEK"/>
+         <enumeration value="GUATEMALA"/>
+         <enumeration value="GUAM"/>
+         <enumeration value="BISSAU-GUINEA"/>
+         <enumeration value="GUYANA"/>
+         <enumeration value="HONGKONG"/>
+         <enumeration value="HEARD-SZIGET ÉS MCDONALDS-SZIGETEK"/>
+         <enumeration value="HONDURAS"/>
+         <enumeration value="HORVÁTORSZÁG"/>
+         <enumeration value="HAITI"/>
+         <enumeration value="INDONÉZIA"/>
+         <enumeration value="ÍRORSZÁG"/>
+         <enumeration value="IZRAEL"/>
+         <enumeration value="MAN SZIGET"/>
+         <enumeration value="INDIA"/>
+         <enumeration value="BRIT INDIAI-ÓCEÁNIAI TERÜLET"/>
+         <enumeration value="IRAK"/>
+         <enumeration value="IRÁN"/>
+         <enumeration value="IZLAND"/>
+         <enumeration value="OLASZORSZÁG"/>
+         <enumeration value="JERSEY"/>
+         <enumeration value="JAMAICA"/>
+         <enumeration value="JORDÁNIA"/>
+         <enumeration value="JAPÁN"/>
+         <enumeration value="KENYA"/>
+         <enumeration value="KIRGIZISZTÁN"/>
+         <enumeration value="KAMBODZSA"/>
+         <enumeration value="KIRIBATI KÖZTÁRSASÁG TUVALU"/>
+         <enumeration value="COMORE-SZIGETEK"/>
+         <enumeration value="SAINT CHRISTOPHER ÉS NEVIS"/>
+         <enumeration value="KOREAI NDK"/>
+         <enumeration value="DÉL KOREA"/>
+         <enumeration value="KUWAIT"/>
+         <enumeration value="KAJMÁN-SZIGETEK"/>
+         <enumeration value="KAZAHSZTÁN"/>
+         <enumeration value="LAOSZ"/>
+         <enumeration value="LIBANON"/>
+         <enumeration value="SAINT LUCIA"/>
+         <enumeration value="LIECHTENSTEIN"/>
+         <enumeration value="SRI LANKA"/>
+         <enumeration value="LIBERIA"/>
+         <enumeration value="LESOTHO"/>
+         <enumeration value="LITVÁNIA"/>
+         <enumeration value="LUXEMBURG"/>
+         <enumeration value="LETTORSZÁG"/>
+         <enumeration value="LÍBIA"/>
+         <enumeration value="MAROKKÓ"/>
+         <enumeration value="MONACO"/>
+         <enumeration value="MOLDOVA"/>
+         <enumeration value="SAINT MARTIN"/>
+         <enumeration value="MALGAS KÖZTÁRSASÁG"/>
+         <enumeration value="MARSHALL-SZIGETEK"/>
+         <enumeration value="ÉSZAK-MACEDÓNIA"/>
+         <enumeration value="MALI"/>
+         <enumeration value="MIANMAR"/>
+         <enumeration value="MONGÓLIA"/>
+         <enumeration value="MACAO"/>
+         <enumeration value="ÉSZAKI-MARIANA-SZIGETEK"/>
+         <enumeration value="MARTINIQUE"/>
+         <enumeration value="MAURITANIA"/>
+         <enumeration value="MONTSERRAT"/>
+         <enumeration value="MÁLTA"/>
+         <enumeration value="MAURITIUS"/>
+         <enumeration value="MALDÍV-SZIGETEK"/>
+         <enumeration value="MALAWI"/>
+         <enumeration value="MEXIKÓ"/>
+         <enumeration value="MALAJZIA"/>
+         <enumeration value="MOZAMBIK"/>
+         <enumeration value="NAMÍBIA"/>
+         <enumeration value="ÚJ-KALEDÓNIA"/>
+         <enumeration value="NIGER"/>
+         <enumeration value="NORFOLK SZIGETEK"/>
+         <enumeration value="NIGÉRIA"/>
+         <enumeration value="NICARAGUA"/>
+         <enumeration value="HOLLANDIA"/>
+         <enumeration value="NORVÉGIA"/>
+         <enumeration value="NEPÁL"/>
+         <enumeration value="NAURU"/>
+         <enumeration value="NIUE"/>
+         <enumeration value="ÚJ-ZÉLAND"/>
+         <enumeration value="OMÁN"/>
+         <enumeration value="PANAMA"/>
+         <enumeration value="PERU"/>
+         <enumeration value="FRANCIA POLINÉZIA"/>
+         <enumeration value="PÁPUA ÚJ-GINEA"/>
+         <enumeration value="FÜLÖP-SZIGETEK"/>
+         <enumeration value="PAKISZTÁN"/>
+         <enumeration value="LENGYELORSZÁG"/>
+         <enumeration value="SAINT PIERRE ÉS MIQUELON"/>
+         <enumeration value="PITCAIRN-SZIGET"/>
+         <enumeration value="PUERTO RICO"/>
+         <enumeration value="PALESZTÍNA"/>
+         <enumeration value="PORTUGÁLIA"/>
+         <enumeration value="PALAU"/>
+         <enumeration value="PARAGUAY"/>
+         <enumeration value="QUATAR"/>
+         <enumeration value="REUNION"/>
+         <enumeration value="ROMÁNIA"/>
+         <enumeration value="OROSZORSZÁG"/>
+         <enumeration value="RUANDA"/>
+         <enumeration value="SZAUD-ARÁBIA"/>
+         <enumeration value="SOLOMON-SZIGETEK"/>
+         <enumeration value="SEYCHELLE-SZIGETEK"/>
+         <enumeration value="SZUDÁN"/>
+         <enumeration value="SVÉDORSZÁG"/>
+         <enumeration value="SZINGAPÚR"/>
+         <enumeration value="SZENT ILONA"/>
+         <enumeration value="SZLOVÉNIA"/>
+         <enumeration value="SVALBARD ÉS JAN MAYEN"/>
+         <enumeration value="SZLOVÁKIA"/>
+         <enumeration value="SIERRA LEONE"/>
+         <enumeration value="SAN MARINO"/>
+         <enumeration value="SZENEGÁL"/>
+         <enumeration value="SZOMÁLIA"/>
+         <enumeration value="SURINAME"/>
+         <enumeration value="DÉL-SZUDÁN"/>
+         <enumeration value="SAO TOME ÉS PRINCIPE"/>
+         <enumeration value="SALVADOR"/>
+         <enumeration value="ST. MAARTEN"/>
+         <enumeration value="SZÍRIA"/>
+         <enumeration value="SZVÁZIFÖLD"/>
+         <enumeration value="TURKS- ÉS CAICOS-SZIGETEK"/>
+         <enumeration value="CSÁD"/>
+         <enumeration value="FRANCIA DÉLI TERÜLETEK"/>
+         <enumeration value="TOGO"/>
+         <enumeration value="THAIFÖLD"/>
+         <enumeration value="TADZSIKISZTÁN"/>
+         <enumeration value="TOKELAU-SZIGETEK"/>
+         <enumeration value="KELET-TIMOR"/>
+         <enumeration value="TÜRKMENISZTÁN"/>
+         <enumeration value="TUNÉZIA"/>
+         <enumeration value="TONGA"/>
+         <enumeration value="TÖRÖKORSZÁG"/>
+         <enumeration value="TRINIDAD ÉS TOBAGO"/>
+         <enumeration value="TUVALU"/>
+         <enumeration value="TAIWAN"/>
+         <enumeration value="TANZÁNIA"/>
+         <enumeration value="UKRAJNA"/>
+         <enumeration value="UGANDA"/>
+         <enumeration value="AMERIKAI CSENDES-ÓCEÁNI-SZIGETEK"/>
+         <enumeration value="AMERIKAI EGYESÜLT ÁLLAMOK"/>
+         <enumeration value="URUGUAY"/>
+         <enumeration value="ÜZBEGISZTÁN"/>
+         <enumeration value="VATIKÁN"/>
+         <enumeration value="SAINT VINCENT ÉS GRENADINES"/>
+         <enumeration value="VENEZUELA"/>
+         <enumeration value="BRIT VIRGIN-SZIGETEK"/>
+         <enumeration value="AMERIKAI VIRGIN-SZIGETEK"/>
+         <enumeration value="VIETNÁMI KÖZTÁRSASÁG"/>
+         <enumeration value="VANUATU"/>
+         <enumeration value="GÁZA ÉS JERIKÓ"/>
+         <enumeration value="WALLIS ÉS FUTUNA"/>
+         <enumeration value="NYUGAT-SZAMOA"/>
+         <enumeration value="KOSZOVÓ"/>
+         <enumeration value="JEMENI ARAB KÖZTÁRSASÁG"/>
+         <enumeration value="MAYOTTE"/>
+         <enumeration value="DÉL-AFRIKAI KÖZTÁRSASÁG"/>
+         <enumeration value="ZAMBIA"/>
+         <enumeration value="ZIMBABWE"/>
+      </restriction>
+   </simpleType>
+   <simpleType name="Enum_K1030A_egyseges_orszagnev_magyar_angol_megnevezes_4">
+      <annotation>
+         <documentation>Enum értékek egyseges_orszagnev_magyar_angol_megnevezes mátrix 4. oszlopból.</documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="AD"/>
+         <enumeration value="AE"/>
+         <enumeration value="AF"/>
+         <enumeration value="AG"/>
+         <enumeration value="AI"/>
+         <enumeration value="AL"/>
+         <enumeration value="AM"/>
+         <enumeration value="AO"/>
+         <enumeration value="AQ"/>
+         <enumeration value="AR"/>
+         <enumeration value="AS"/>
+         <enumeration value="AT"/>
+         <enumeration value="AU"/>
+         <enumeration value="AW"/>
+         <enumeration value="AX"/>
+         <enumeration value="AZ"/>
+         <enumeration value="BA"/>
+         <enumeration value="BB"/>
+         <enumeration value="BD"/>
+         <enumeration value="BE"/>
+         <enumeration value="BF"/>
+         <enumeration value="BG"/>
+         <enumeration value="BH"/>
+         <enumeration value="BI"/>
+         <enumeration value="BJ"/>
+         <enumeration value="BL"/>
+         <enumeration value="BM"/>
+         <enumeration value="BN"/>
+         <enumeration value="BO"/>
+         <enumeration value="BQ"/>
+         <enumeration value="BR"/>
+         <enumeration value="BS"/>
+         <enumeration value="BT"/>
+         <enumeration value="BV"/>
+         <enumeration value="BW"/>
+         <enumeration value="BY"/>
+         <enumeration value="BZ"/>
+         <enumeration value="CA"/>
+         <enumeration value="CC"/>
+         <enumeration value="CD"/>
+         <enumeration value="CF"/>
+         <enumeration value="CG"/>
+         <enumeration value="CH"/>
+         <enumeration value="CI"/>
+         <enumeration value="CK"/>
+         <enumeration value="CL"/>
+         <enumeration value="CM"/>
+         <enumeration value="CN"/>
+         <enumeration value="CO"/>
+         <enumeration value="CR"/>
+         <enumeration value="RS"/>
+         <enumeration value="ME"/>
+         <enumeration value="CU"/>
+         <enumeration value="CV"/>
+         <enumeration value="CW"/>
+         <enumeration value="CX"/>
+         <enumeration value="CY"/>
+         <enumeration value="CZ"/>
+         <enumeration value="DE"/>
+         <enumeration value="DJ"/>
+         <enumeration value="DK"/>
+         <enumeration value="DM"/>
+         <enumeration value="DO"/>
+         <enumeration value="DZ"/>
+         <enumeration value="EC"/>
+         <enumeration value="EE"/>
+         <enumeration value="EG"/>
+         <enumeration value="EH"/>
+         <enumeration value="ER"/>
+         <enumeration value="ES"/>
+         <enumeration value="ET"/>
+         <enumeration value="FI"/>
+         <enumeration value="FJ"/>
+         <enumeration value="FK"/>
+         <enumeration value="FM"/>
+         <enumeration value="FO"/>
+         <enumeration value="FR"/>
+         <enumeration value="FX"/>
+         <enumeration value="GA"/>
+         <enumeration value="GB"/>
+         <enumeration value="GD"/>
+         <enumeration value="GE"/>
+         <enumeration value="GF"/>
+         <enumeration value="GG"/>
+         <enumeration value="GH"/>
+         <enumeration value="GI"/>
+         <enumeration value="GL"/>
+         <enumeration value="GM"/>
+         <enumeration value="GN"/>
+         <enumeration value="GP"/>
+         <enumeration value="GQ"/>
+         <enumeration value="GR"/>
+         <enumeration value="GS"/>
+         <enumeration value="GT"/>
+         <enumeration value="GU"/>
+         <enumeration value="GW"/>
+         <enumeration value="GY"/>
+         <enumeration value="HK"/>
+         <enumeration value="HM"/>
+         <enumeration value="HN"/>
+         <enumeration value="HR"/>
+         <enumeration value="HT"/>
+         <enumeration value="ID"/>
+         <enumeration value="IE"/>
+         <enumeration value="IL"/>
+         <enumeration value="IM"/>
+         <enumeration value="IN"/>
+         <enumeration value="IO"/>
+         <enumeration value="IQ"/>
+         <enumeration value="IR"/>
+         <enumeration value="IS"/>
+         <enumeration value="IT"/>
+         <enumeration value="JE"/>
+         <enumeration value="JM"/>
+         <enumeration value="JO"/>
+         <enumeration value="JP"/>
+         <enumeration value="KE"/>
+         <enumeration value="KG"/>
+         <enumeration value="KH"/>
+         <enumeration value="KI"/>
+         <enumeration value="KM"/>
+         <enumeration value="KN"/>
+         <enumeration value="KP"/>
+         <enumeration value="KR"/>
+         <enumeration value="KW"/>
+         <enumeration value="KY"/>
+         <enumeration value="KZ"/>
+         <enumeration value="LA"/>
+         <enumeration value="LB"/>
+         <enumeration value="LC"/>
+         <enumeration value="LI"/>
+         <enumeration value="LK"/>
+         <enumeration value="LR"/>
+         <enumeration value="LS"/>
+         <enumeration value="LT"/>
+         <enumeration value="LU"/>
+         <enumeration value="LV"/>
+         <enumeration value="LY"/>
+         <enumeration value="MA"/>
+         <enumeration value="MC"/>
+         <enumeration value="MD"/>
+         <enumeration value="MF"/>
+         <enumeration value="MG"/>
+         <enumeration value="MH"/>
+         <enumeration value="MK"/>
+         <enumeration value="ML"/>
+         <enumeration value="MM"/>
+         <enumeration value="MN"/>
+         <enumeration value="MO"/>
+         <enumeration value="MP"/>
+         <enumeration value="MQ"/>
+         <enumeration value="MR"/>
+         <enumeration value="MS"/>
+         <enumeration value="MT"/>
+         <enumeration value="MU"/>
+         <enumeration value="MV"/>
+         <enumeration value="MW"/>
+         <enumeration value="MX"/>
+         <enumeration value="MY"/>
+         <enumeration value="MZ"/>
+         <enumeration value="NA"/>
+         <enumeration value="NC"/>
+         <enumeration value="NE"/>
+         <enumeration value="NF"/>
+         <enumeration value="NG"/>
+         <enumeration value="NI"/>
+         <enumeration value="NL"/>
+         <enumeration value="NO"/>
+         <enumeration value="NP"/>
+         <enumeration value="NR"/>
+         <enumeration value="NU"/>
+         <enumeration value="NZ"/>
+         <enumeration value="OM"/>
+         <enumeration value="PA"/>
+         <enumeration value="PE"/>
+         <enumeration value="PF"/>
+         <enumeration value="PG"/>
+         <enumeration value="PH"/>
+         <enumeration value="PK"/>
+         <enumeration value="PL"/>
+         <enumeration value="PM"/>
+         <enumeration value="PN"/>
+         <enumeration value="PR"/>
+         <enumeration value="PS"/>
+         <enumeration value="PT"/>
+         <enumeration value="PW"/>
+         <enumeration value="PY"/>
+         <enumeration value="QA"/>
+         <enumeration value="RE"/>
+         <enumeration value="RO"/>
+         <enumeration value="RU"/>
+         <enumeration value="RW"/>
+         <enumeration value="SA"/>
+         <enumeration value="SB"/>
+         <enumeration value="SC"/>
+         <enumeration value="SD"/>
+         <enumeration value="SE"/>
+         <enumeration value="SG"/>
+         <enumeration value="SH"/>
+         <enumeration value="SI"/>
+         <enumeration value="SJ"/>
+         <enumeration value="SK"/>
+         <enumeration value="SL"/>
+         <enumeration value="SM"/>
+         <enumeration value="SN"/>
+         <enumeration value="SO"/>
+         <enumeration value="SR"/>
+         <enumeration value="SS"/>
+         <enumeration value="ST"/>
+         <enumeration value="SV"/>
+         <enumeration value="SX"/>
+         <enumeration value="SY"/>
+         <enumeration value="SZ"/>
+         <enumeration value="TC"/>
+         <enumeration value="TD"/>
+         <enumeration value="TF"/>
+         <enumeration value="TG"/>
+         <enumeration value="TH"/>
+         <enumeration value="TJ"/>
+         <enumeration value="TK"/>
+         <enumeration value="TL"/>
+         <enumeration value="TM"/>
+         <enumeration value="TN"/>
+         <enumeration value="TO"/>
+         <enumeration value="TR"/>
+         <enumeration value="TT"/>
+         <enumeration value="TV"/>
+         <enumeration value="TW"/>
+         <enumeration value="TZ"/>
+         <enumeration value="UA"/>
+         <enumeration value="UG"/>
+         <enumeration value="UM"/>
+         <enumeration value="US"/>
+         <enumeration value="UY"/>
+         <enumeration value="UZ"/>
+         <enumeration value="VA"/>
+         <enumeration value="VC"/>
+         <enumeration value="VE"/>
+         <enumeration value="VG"/>
+         <enumeration value="VI"/>
+         <enumeration value="VN"/>
+         <enumeration value="VU"/>
+         <enumeration value="W1"/>
+         <enumeration value="WF"/>
+         <enumeration value="WS"/>
+         <enumeration value="XK"/>
+         <enumeration value="YE"/>
+         <enumeration value="YT"/>
+         <enumeration value="ZA"/>
+         <enumeration value="ZM"/>
+         <enumeration value="ZW"/>
+      </restriction>
+   </simpleType>
+   <simpleType name="Enum_K1030A_egyseges_orszagkodok_MOnelkul_1">
+      <annotation>
+         <documentation>Enum értékek egyseges_orszagkodok_MOnelkul mátrix 1. oszlopból.</documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="AD"/>
+         <enumeration value="AE"/>
+         <enumeration value="AF"/>
+         <enumeration value="AG"/>
+         <enumeration value="AI"/>
+         <enumeration value="AL"/>
+         <enumeration value="AM"/>
+         <enumeration value="AO"/>
+         <enumeration value="AQ"/>
+         <enumeration value="AR"/>
+         <enumeration value="AS"/>
+         <enumeration value="AT"/>
+         <enumeration value="AU"/>
+         <enumeration value="AW"/>
+         <enumeration value="AX"/>
+         <enumeration value="AZ"/>
+         <enumeration value="BA"/>
+         <enumeration value="BB"/>
+         <enumeration value="BD"/>
+         <enumeration value="BE"/>
+         <enumeration value="BF"/>
+         <enumeration value="BG"/>
+         <enumeration value="BH"/>
+         <enumeration value="BI"/>
+         <enumeration value="BJ"/>
+         <enumeration value="BL"/>
+         <enumeration value="BM"/>
+         <enumeration value="BN"/>
+         <enumeration value="BO"/>
+         <enumeration value="BQ"/>
+         <enumeration value="BR"/>
+         <enumeration value="BS"/>
+         <enumeration value="BT"/>
+         <enumeration value="BV"/>
+         <enumeration value="BW"/>
+         <enumeration value="BY"/>
+         <enumeration value="BZ"/>
+         <enumeration value="CA"/>
+         <enumeration value="CC"/>
+         <enumeration value="CD"/>
+         <enumeration value="CF"/>
+         <enumeration value="CG"/>
+         <enumeration value="CH"/>
+         <enumeration value="CI"/>
+         <enumeration value="CK"/>
+         <enumeration value="CL"/>
+         <enumeration value="CM"/>
+         <enumeration value="CN"/>
+         <enumeration value="CO"/>
+         <enumeration value="CR"/>
+         <enumeration value="CU"/>
+         <enumeration value="CV"/>
+         <enumeration value="CW"/>
+         <enumeration value="CX"/>
+         <enumeration value="CY"/>
+         <enumeration value="CZ"/>
+         <enumeration value="DE"/>
+         <enumeration value="DJ"/>
+         <enumeration value="DK"/>
+         <enumeration value="DM"/>
+         <enumeration value="DO"/>
+         <enumeration value="DZ"/>
+         <enumeration value="EC"/>
+         <enumeration value="EE"/>
+         <enumeration value="EG"/>
+         <enumeration value="EH"/>
+         <enumeration value="ER"/>
+         <enumeration value="ES"/>
+         <enumeration value="ET"/>
+         <enumeration value="FI"/>
+         <enumeration value="FJ"/>
+         <enumeration value="FK"/>
+         <enumeration value="FM"/>
+         <enumeration value="FO"/>
+         <enumeration value="FR"/>
+         <enumeration value="FX"/>
+         <enumeration value="GA"/>
+         <enumeration value="GB"/>
+         <enumeration value="GD"/>
+         <enumeration value="GE"/>
+         <enumeration value="GF"/>
+         <enumeration value="GG"/>
+         <enumeration value="GH"/>
+         <enumeration value="GI"/>
+         <enumeration value="GL"/>
+         <enumeration value="GM"/>
+         <enumeration value="GN"/>
+         <enumeration value="GP"/>
+         <enumeration value="GQ"/>
+         <enumeration value="GR"/>
+         <enumeration value="GS"/>
+         <enumeration value="GT"/>
+         <enumeration value="GU"/>
+         <enumeration value="GW"/>
+         <enumeration value="GY"/>
+         <enumeration value="HK"/>
+         <enumeration value="HM"/>
+         <enumeration value="HN"/>
+         <enumeration value="HR"/>
+         <enumeration value="HT"/>
+         <enumeration value="ID"/>
+         <enumeration value="IE"/>
+         <enumeration value="IL"/>
+         <enumeration value="IM"/>
+         <enumeration value="IN"/>
+         <enumeration value="IO"/>
+         <enumeration value="IQ"/>
+         <enumeration value="IR"/>
+         <enumeration value="IS"/>
+         <enumeration value="IT"/>
+         <enumeration value="JE"/>
+         <enumeration value="JM"/>
+         <enumeration value="JO"/>
+         <enumeration value="JP"/>
+         <enumeration value="KE"/>
+         <enumeration value="KG"/>
+         <enumeration value="KH"/>
+         <enumeration value="KI"/>
+         <enumeration value="KM"/>
+         <enumeration value="KN"/>
+         <enumeration value="KP"/>
+         <enumeration value="KR"/>
+         <enumeration value="KW"/>
+         <enumeration value="KY"/>
+         <enumeration value="KZ"/>
+         <enumeration value="LA"/>
+         <enumeration value="LB"/>
+         <enumeration value="LC"/>
+         <enumeration value="LI"/>
+         <enumeration value="LK"/>
+         <enumeration value="LR"/>
+         <enumeration value="LS"/>
+         <enumeration value="LT"/>
+         <enumeration value="LU"/>
+         <enumeration value="LV"/>
+         <enumeration value="LY"/>
+         <enumeration value="MA"/>
+         <enumeration value="MC"/>
+         <enumeration value="MD"/>
+         <enumeration value="ME"/>
+         <enumeration value="MF"/>
+         <enumeration value="MG"/>
+         <enumeration value="MH"/>
+         <enumeration value="MK"/>
+         <enumeration value="ML"/>
+         <enumeration value="MM"/>
+         <enumeration value="MN"/>
+         <enumeration value="MO"/>
+         <enumeration value="MP"/>
+         <enumeration value="MQ"/>
+         <enumeration value="MR"/>
+         <enumeration value="MS"/>
+         <enumeration value="MT"/>
+         <enumeration value="MU"/>
+         <enumeration value="MV"/>
+         <enumeration value="MW"/>
+         <enumeration value="MX"/>
+         <enumeration value="MY"/>
+         <enumeration value="MZ"/>
+         <enumeration value="NA"/>
+         <enumeration value="NC"/>
+         <enumeration value="NE"/>
+         <enumeration value="NF"/>
+         <enumeration value="NG"/>
+         <enumeration value="NI"/>
+         <enumeration value="NL"/>
+         <enumeration value="NO"/>
+         <enumeration value="NP"/>
+         <enumeration value="NR"/>
+         <enumeration value="NU"/>
+         <enumeration value="NZ"/>
+         <enumeration value="OM"/>
+         <enumeration value="PA"/>
+         <enumeration value="PE"/>
+         <enumeration value="PF"/>
+         <enumeration value="PG"/>
+         <enumeration value="PH"/>
+         <enumeration value="PK"/>
+         <enumeration value="PL"/>
+         <enumeration value="PM"/>
+         <enumeration value="PN"/>
+         <enumeration value="PR"/>
+         <enumeration value="PS"/>
+         <enumeration value="PT"/>
+         <enumeration value="PW"/>
+         <enumeration value="PY"/>
+         <enumeration value="QA"/>
+         <enumeration value="RE"/>
+         <enumeration value="RO"/>
+         <enumeration value="RS"/>
+         <enumeration value="RU"/>
+         <enumeration value="RW"/>
+         <enumeration value="SA"/>
+         <enumeration value="SB"/>
+         <enumeration value="SC"/>
+         <enumeration value="SD"/>
+         <enumeration value="SE"/>
+         <enumeration value="SG"/>
+         <enumeration value="SH"/>
+         <enumeration value="SI"/>
+         <enumeration value="SJ"/>
+         <enumeration value="SK"/>
+         <enumeration value="SL"/>
+         <enumeration value="SM"/>
+         <enumeration value="SN"/>
+         <enumeration value="SO"/>
+         <enumeration value="SR"/>
+         <enumeration value="SS"/>
+         <enumeration value="ST"/>
+         <enumeration value="SV"/>
+         <enumeration value="SX"/>
+         <enumeration value="SY"/>
+         <enumeration value="SZ"/>
+         <enumeration value="TC"/>
+         <enumeration value="TD"/>
+         <enumeration value="TF"/>
+         <enumeration value="TG"/>
+         <enumeration value="TH"/>
+         <enumeration value="TJ"/>
+         <enumeration value="TK"/>
+         <enumeration value="TL"/>
+         <enumeration value="TM"/>
+         <enumeration value="TN"/>
+         <enumeration value="TO"/>
+         <enumeration value="TR"/>
+         <enumeration value="TT"/>
+         <enumeration value="TV"/>
+         <enumeration value="TW"/>
+         <enumeration value="TZ"/>
+         <enumeration value="UA"/>
+         <enumeration value="UG"/>
+         <enumeration value="UM"/>
+         <enumeration value="US"/>
+         <enumeration value="UY"/>
+         <enumeration value="UZ"/>
+         <enumeration value="VA"/>
+         <enumeration value="VC"/>
+         <enumeration value="VE"/>
+         <enumeration value="VG"/>
+         <enumeration value="VI"/>
+         <enumeration value="VN"/>
+         <enumeration value="VU"/>
+         <enumeration value="W1"/>
+         <enumeration value="WF"/>
+         <enumeration value="WS"/>
+         <enumeration value="XK"/>
+         <enumeration value="YE"/>
+         <enumeration value="YT"/>
+         <enumeration value="ZA"/>
+         <enumeration value="ZM"/>
+         <enumeration value="ZW"/>
+      </restriction>
+   </simpleType>
+   <simpleType name="Enum_K1030A_kontroll_egyseges_devizanem_mnb_1">
+      <annotation>
+         <documentation>Enum értékek kontroll_egyseges_devizanem_mnb mátrix 1. oszlopból.</documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="AUD"/>
+         <enumeration value="BGN"/>
+         <enumeration value="BRL"/>
+         <enumeration value="CAD"/>
+         <enumeration value="CHF"/>
+         <enumeration value="CNY"/>
+         <enumeration value="CZK"/>
+         <enumeration value="DKK"/>
+         <enumeration value="EUR"/>
+         <enumeration value="GBP"/>
+         <enumeration value="HKD"/>
+         <enumeration value="HRK"/>
+         <enumeration value="IDR"/>
+         <enumeration value="ILS"/>
+         <enumeration value="INR"/>
+         <enumeration value="ISK"/>
+         <enumeration value="JPY"/>
+         <enumeration value="KRW"/>
+         <enumeration value="MXN"/>
+         <enumeration value="MYR"/>
+         <enumeration value="NOK"/>
+         <enumeration value="NZD"/>
+         <enumeration value="PHP"/>
+         <enumeration value="PLN"/>
+         <enumeration value="RON"/>
+         <enumeration value="RSD"/>
+         <enumeration value="RUB"/>
+         <enumeration value="SEK"/>
+         <enumeration value="SGD"/>
+         <enumeration value="THB"/>
+         <enumeration value="TRY"/>
+         <enumeration value="UAH"/>
+         <enumeration value="USD"/>
+         <enumeration value="ZAR"/>
+         <enumeration value="HUF"/>
+      </restriction>
+   </simpleType>
+   <complexType name="Form_K1030A_Type">
+      <annotation>
+         <documentation>A teljes nyomtatvány K1030A részbiztonylatának szerkezetét leíró típus.</documentation>
+      </annotation>
+      <sequence>
+         <element name="Block_120001"
+                  type="tns:Block_K1030A_120001_Type"
+                  minOccurs="0"
+                  meta:metaType="BlockMetaType">
+            <annotation>
+               <documentation>Főbizonylat / Primary tax document</documentation>
+            </annotation>
+         </element>
+      </sequence>
+   </complexType>
+   <complexType name="Block_K1030A_120001_Type">
+      <annotation>
+         <documentation>Főbizonylat / Primary tax document</documentation>
+      </annotation>
+      <all>
+         <element name="FieldGroup_120002"
+                  type="tns:FieldGroup_K1030A_120002_Type"
+                  minOccurs="0"
+                  meta:metaType="FieldGroupMetaType">
+            <annotation>
+               <documentation>Azonosító adatok / Identification data</documentation>
+            </annotation>
+         </element>
+         <element name="FieldGroup_120006"
+                  type="tns:FieldGroup_K1030A_120006_Type"
+                  minOccurs="0"
+                  meta:metaType="FieldGroupMetaType">
+            <annotation>
+               <documentation>Székhely / Seat</documentation>
+            </annotation>
+         </element>
+         <element name="FieldGroup_120007"
+                  type="tns:FieldGroup_K1030A_120007_Type"
+                  minOccurs="0"
+                  meta:metaType="FieldGroupMetaType">
+            <annotation>
+               <documentation>Levelezési cím / Postal address</documentation>
+            </annotation>
+         </element>
+         <element name="FieldGroup_120008"
+                  type="tns:FieldGroup_K1030A_120008_Type"
+                  minOccurs="0"
+                  meta:metaType="FieldGroupMetaType">
+            <annotation>
+               <documentation>Ügyintéző adatai / Data of contact person</documentation>
+            </annotation>
+         </element>
+         <element name="FieldGroup_120010"
+                  type="tns:FieldGroup_K1030A_120010_Type"
+                  minOccurs="0"
+                  meta:metaType="FieldGroupMetaType">
+            <annotation>
+               <documentation>Adatszolgáltatás jellemzői / Characteristics of the data</documentation>
+            </annotation>
+         </element>
+         <element name="FieldGroup_120012"
+                  type="tns:FieldGroup_K1030A_120012_Type"
+                  minOccurs="0"
+                  meta:metaType="FieldGroupMetaType">
+            <annotation>
+               <documentation>Adatszolgáltató pénzforgalmi adatai / Data provider´s payment data</documentation>
+            </annotation>
+         </element>
+         <element name="FieldGroup_120020"
+                  type="tns:FieldGroup_K1030A_120020_Type"
+                  minOccurs="0"
+                  meta:metaType="FieldGroupMetaType">
+            <annotation>
+               <documentation>Meghatalmazás / Authorization</documentation>
+            </annotation>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="FieldGroup_K1030A_120002_Type">
+      <annotation>
+         <documentation>Azonosító adatok / Identification data</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0A0001E001A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Adatszolgáltató adószáma / Data-supplier´s tax number (adoszam)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="11"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E003A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jogelődjének adószáma / Predecessor´s tax number (jogelod_adoszam)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="11"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E004A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Letelepedés szerinti állam állami adóhatósága által megállapított azonosító jele / State identification quoted by the state tax authority of the country of settlement (letelepedes)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="12"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E005A"
+                  minOccurs="0"
+                  type="tns:Enum_K1030A_egyseges_orszagkodok_MOnelkul_1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Adatszolgáltató illetőség szerinti országkódja / Country code of the data-supplier´s residence (orszagkod)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001E006A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Adatszolgáltató neve / Name of data provider (nev)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="FieldGroup_K1030A_120006_Type">
+      <annotation>
+         <documentation>Székhely / Seat</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0A0001E007A"
+                  minOccurs="0"
+                  type="xs:boolean"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Külföldi cím/ Foreign address (szekhely_kulfoldi)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001E008A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Országkód / Country code (szekhely_kod)</documentation>
+            </annotation>
+            <simpleType>
+               <union memberTypes="tns:Enum_K1030A_egyseges_orszagnev_magyar_angol_megnevezes_4">
+                  <simpleType>
+                     <restriction base="string">
+                        <minLength value="1"/>
+                        <maxLength value="2"/>
+                        <pattern value="[A-Z]+"/>
+                     </restriction>
+                  </simpleType>
+               </union>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E009A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Ország / Country (szekhely_orszag)</documentation>
+            </annotation>
+            <simpleType>
+               <union memberTypes="tns:Enum_K1030A_egyseges_orszagnev_magyar_angol_megnevezes_2">
+                  <simpleType>
+                     <restriction base="string">
+                        <minLength value="1"/>
+                        <maxLength value="80"/>
+                        <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+                     </restriction>
+                  </simpleType>
+               </union>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E010A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Irányítószám / Zip code (szekhely_iranyitoszam)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="9"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E011A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Város/község / City/village (szekhely_varos)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E012A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Közterület neve / Name of public area (szekhely_kozter_nev)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="40"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E013A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jellege / Nature of the public area (szekhely_kozter_jelleg)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="20"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E014A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Házszám / Number (szekhely_hazszam)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="15"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E015A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Épület / Building (szekhely_epulet)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="6"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E016A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Lépcsőház / Staircase (szekhely_lepcsohaz)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="6"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E017A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Emelet / Floor (szekhely_emelet)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="6"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E018A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Ajtó / Door (szekhely_ajto)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="6"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="FieldGroup_K1030A_120007_Type">
+      <annotation>
+         <documentation>Levelezési cím / Postal address</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0A0001E019A"
+                  minOccurs="0"
+                  type="xs:boolean"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Külföldi cím / Foreign address (levelezesi_kulfoldi)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001E020A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Országkód / Country code (levelezesi_kod)</documentation>
+            </annotation>
+            <simpleType>
+               <union memberTypes="tns:Enum_K1030A_egyseges_orszagnev_magyar_angol_megnevezes_4">
+                  <simpleType>
+                     <restriction base="string">
+                        <minLength value="1"/>
+                        <maxLength value="2"/>
+                        <pattern value="[A-Z]+"/>
+                     </restriction>
+                  </simpleType>
+               </union>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E021A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Ország / Country (levelezesi_orszag)</documentation>
+            </annotation>
+            <simpleType>
+               <union memberTypes="tns:Enum_K1030A_egyseges_orszagnev_magyar_angol_megnevezes_2">
+                  <simpleType>
+                     <restriction base="string">
+                        <minLength value="1"/>
+                        <maxLength value="80"/>
+                        <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+                     </restriction>
+                  </simpleType>
+               </union>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E022A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Irányítószám / Zip code (levelezesi_iranyitoszam)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="9"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E023A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Város/község / City/village (levelezesi_varos)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E024A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Közterület neve / Name of public area (levelezesi_kozter_nev)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="40"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E025A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jellege / Nature of the public area (levelezesi_kozter_jelleg)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="20"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E026A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Házszám / Number (levelezesi_hazszam)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="15"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E027A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Épület / Building (levelezesi_epulet)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="6"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E028A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Lépcsőház / Staircase (levelezesi_lepcsohaz)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="6"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E029A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Emelet / Floor (levelezesi_emelet)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="6"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E030A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Ajtó / Door (levelezesi_ajto)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="6"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="FieldGroup_K1030A_120008_Type">
+      <annotation>
+         <documentation>Ügyintéző adatai / Data of contact person</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0A0001E031A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Név / Name (ugyintezo_neve)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001E032A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Telefonszám / Telephone number (ugyintezo_telefonszama)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="40"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="FieldGroup_K1030A_120010_Type">
+      <annotation>
+         <documentation>Adatszolgáltatás jellemzői / Characteristics of the data</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0A0001F002A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Adatszolgáltatás éve / Year of data (adatszolg_eve)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="4"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F003A"
+                  minOccurs="0"
+                  type="xs:boolean"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Soron kívül teljesítés jelölése / Discharge of data closure out of turn (adatszolg_soron_kivul)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001F001A"
+                  minOccurs="0"
+                  type="tns:Enum_K1030A_0A0001F001A"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jellege / Nature of data disclosure (adatszolg_jellege)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001E002A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Hibásnak minősített adatszolgáltatás vonalkódja / Barcode of defective data report (vonalkod)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001F004A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Az érintett magánszemélyek száma / Number of individuals involved disclosure (maganszemelyek_szama)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="7"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="FieldGroup_K1030A_120012_Type">
+      <annotation>
+         <documentation>Adatszolgáltató pénzforgalmi adatai / Data provider´s payment data</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0A0001G001A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Belföldi pénzforgalmi adatok / Domestic payment data ¦ Számlaszám / Account number (bank_számlaszám)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="8"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001G002A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Belföldi pénzforgalmi adatok / Domestic payment data (bank_alszámlaszám)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="16"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001G003A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Belföldi pénzforgalmi adatok / Domestic payment data ¦ Számlavezető pénzforgalmi szolgáltató neve / Name of the account manager financial service provider (bank_számlavezető_név)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001G007A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Külföldi pénzforgalmi adatok / Foreign payment data ¦ Külföldi fizetési számlaszám / Foreign payment account number (külföldi_bank_számlaszám)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="32"/>
+                  <pattern value="[A-Z0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001G004A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Külföldi pénzforgalmi adatok / Foreign payment data ¦ Külföldi számla tulajdonosának neve / Name of the holder of the foreign account (külföldi_bank_szlatulajdonos)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001G008A"
+                  minOccurs="0"
+                  type="tns:Enum_K1030A_egyseges_orszagkodok_MOnelkul_1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Külföldi pénzforgalmi adatok / Foreign payment data ¦ Országkód / Country code (külföldi_bank_országkód)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001G006A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Külföldi pénzforgalmi adatok / Foreign payment data ¦ SWIFT-kód / SWIFT code (külföldi_bank_swiftkód)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="11"/>
+                  <pattern value="[A-Z0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001G009A"
+                  minOccurs="0"
+                  type="tns:Enum_K1030A_kontroll_egyseges_devizanem_mnb_1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Külföldi pénzforgalmi adatok / Foreign payment data ¦ Devizanem / Type of currency (külföldi_bank_devizanem)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001G005A"
+                  minOccurs="0"
+                  type="xs:boolean"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Külföldi pénzforgalmi adatok / Foreign payment data ¦ IBAN számlaszám jelölése / Indicate IBAN account number here (külföldi_bank_iban)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001G010A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Külföldi pénzforgalmi adatok / Foreign payment data ¦ Külföldi számlát vezető pénzügyi szolgáltató neve / Name of the financial service provider managing the foreign account (külföldi_bank_név)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001G011A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Külföldi pénzforgalmi adatok / Foreign payment data ¦ Külföldi számlát vezető pénzügyi szolgáltató címe / Address of the financial service provider managing the foreign account (külföldi_bank_cím)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="FieldGroup_K1030A_120020_Type">
+      <annotation>
+         <documentation>Meghatalmazás / Authorization</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0A0001H003A"
+                  minOccurs="0"
+                  type="xs:boolean"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jelölje, ha / Mark if ¦ eseti meghatalmazását csatolta! / authorization is attached! (meghatalmazott)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001H004A"
+                  minOccurs="0"
+                  type="xs:boolean"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jelölje, ha / Mark if ¦ Ön az állami adó- és vámhatósághoz bejelentett, az adatszolgáltatás aláírására jogosult állandó meghatalmazott! / you hold a permanent authorization declared to the national tax and customs authority for signing data supply! (allando_meghatalmazott)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001H001A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Felelősségem tudatában kijelentem, hogy az adatszolgáltatásban közölt adatok a valóságnak megfelelnek. / In the consciousness of my responsibility I declare that the information provided in the data reporting is correct. ¦ Helység / Place (helyseg)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001H002A"
+                  minOccurs="0"
+                  type="xs:date"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Felelősségem tudatában kijelentem, hogy az adatszolgáltatásban közölt adatok a valóságnak megfelelnek. / In the consciousness of my responsibility I declare that the information provided in the data reporting is correct. ¦ Dátum / Date (beadas_datuma)</documentation>
+            </annotation>
+         </element>
+      </all>
+   </complexType>
+   <simpleType name="Enum_K1030M_0A0001D001A">
+      <annotation>
+         <documentation>Enum értékek </documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="H">
+            <annotation>
+               <documentation>H</documentation>
+            </annotation>
+         </enumeration>
+      </restriction>
+   </simpleType>
+   <simpleType name="Enum_K1030M_0A0001D002A">
+      <annotation>
+         <documentation>Enum értékek </documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="T">
+            <annotation>
+               <documentation>T</documentation>
+            </annotation>
+         </enumeration>
+      </restriction>
+   </simpleType>
+   <simpleType name="Enum_K1030M_egyseges_titulus_1">
+      <annotation>
+         <documentation>Enum értékek egyseges_titulus mátrix 1. oszlopból.</documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="Dr."/>
+         <enumeration value="Dr.Dr."/>
+         <enumeration value="Id."/>
+         <enumeration value="Id.Dr."/>
+         <enumeration value="Ifj."/>
+         <enumeration value="Ifj.Dr."/>
+         <enumeration value="Özv."/>
+         <enumeration value="Özv.Dr."/>
+         <enumeration value="Prof."/>
+         <enumeration value="Dr.Pr."/>
+         <enumeration value="Pr.Dr."/>
+         <enumeration value="Dr.Habil."/>
+      </restriction>
+   </simpleType>
+   <simpleType name="Enum_K1030M_egyseges_devizanem_1">
+      <annotation>
+         <documentation>Enum értékek egyseges_devizanem mátrix 1. oszlopból.</documentation>
+      </annotation>
+      <restriction base="xs:string">
+         <enumeration value="AUD"/>
+         <enumeration value="CAD"/>
+         <enumeration value="CHF"/>
+         <enumeration value="CZK"/>
+         <enumeration value="DKK"/>
+         <enumeration value="EUR"/>
+         <enumeration value="GBP"/>
+         <enumeration value="JPY"/>
+         <enumeration value="NOK"/>
+         <enumeration value="PLN"/>
+         <enumeration value="SEK"/>
+         <enumeration value="USD"/>
+         <enumeration value="HUF"/>
+      </restriction>
+   </simpleType>
+   <complexType name="Form_K1030M_Type">
+      <annotation>
+         <documentation>A teljes nyomtatvány K1030M részbiztonylatának szerkezetét leíró típus.</documentation>
+      </annotation>
+      <sequence>
+         <element name="Block_120001"
+                  type="tns:Block_K1030M_120001_Type"
+                  minOccurs="0"
+                  meta:metaType="BlockMetaType">
+            <annotation>
+               <documentation>MAGÁNSZEMÉLYENKÉNTI ÖSSZESÍTŐ / SUMMARY FOR PRIVATE PERSON</documentation>
+            </annotation>
+         </element>
+      </sequence>
+   </complexType>
+   <complexType name="Block_K1030M_120001_Type">
+      <annotation>
+         <documentation>MAGÁNSZEMÉLYENKÉNTI ÖSSZESÍTŐ / SUMMARY FOR PRIVATE PERSON</documentation>
+      </annotation>
+      <all>
+         <element name="FieldGroup_120004"
+                  type="tns:FieldGroup_K1030M_120004_Type"
+                  minOccurs="0"
+                  meta:metaType="FieldGroupMetaType">
+            <annotation>
+               <documentation>Magánszemély adatai / Data of private person</documentation>
+            </annotation>
+         </element>
+         <element name="FieldGroup_120005"
+                  type="tns:FieldGroup_K1030M_120005_Type"
+                  minOccurs="0"
+                  meta:metaType="FieldGroupMetaType">
+            <annotation>
+               <documentation>Adatszolgáltatás jellege / Nature of data disclosure</documentation>
+            </annotation>
+         </element>
+         <element name="Chain_120006"
+                  type="tns:Chain_K1030M_120006_Type"
+                  minOccurs="0"
+                  meta:metaType="ChainMetaType">
+            <annotation>
+               <documentation>A rendelkezési jogosultság alapjául szolgáló összeg / Amount base on dispositional right</documentation>
+            </annotation>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="Chain_K1030M_120006_Type">
+      <annotation>
+         <documentation>A rendelkezési jogosultság alapjául szolgáló összeg / Amount base on dispositional right</documentation>
+      </annotation>
+      <sequence>
+         <element name="Chain_elem" minOccurs="0" maxOccurs="99">
+            <annotation>
+               <documentation>Lánc ismétlődő elemei</documentation>
+            </annotation>
+            <complexType>
+               <sequence>
+                  <element name="FieldGroup_120007"
+                           type="tns:FieldGroup_K1030M_120007_Type"
+                           minOccurs="1"
+                           meta:metaType="FieldGroupMetaType">
+                     <annotation>
+                        <documentation>A rendelkezési jogosultság alapjául szolgáló összeg / Amount base on dispositional right</documentation>
+                     </annotation>
+                  </element>
+               </sequence>
+            </complexType>
+         </element>
+      </sequence>
+   </complexType>
+   <complexType name="FieldGroup_K1030M_120004_Type">
+      <annotation>
+         <documentation>Magánszemély adatai / Data of private person</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0A0001C003A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Adóazonosító jele / Tax identification number (adoazonosito_jel)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="10"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001C004A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Titulusa / Title (titulus)</documentation>
+            </annotation>
+            <simpleType>
+               <union memberTypes="tns:Enum_K1030M_egyseges_titulus_1">
+                  <simpleType>
+                     <restriction base="string">
+                        <minLength value="1"/>
+                        <maxLength value="20"/>
+                        <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+                     </restriction>
+                  </simpleType>
+               </union>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001C005A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Családi neve / Family name (vnev)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="40"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001C006A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Utóneve / First name (knev)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="40"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001C001A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>(adatszolgaltato_adoszam)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="11"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0A0001C002A"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>(adatszolgaltato_nev)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="80"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="FieldGroup_K1030M_120005_Type">
+      <annotation>
+         <documentation>Adatszolgáltatás jellege / Nature of data disclosure</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0A0001D001A"
+                  minOccurs="0"
+                  type="tns:Enum_K1030M_0A0001D001A"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jelölje "H" betűvel, ha az adatszolgáltatása adózói javításnak (helyesbítésnek) minősül! / Mark "H" if your data disclosure is to be considered as taxpayer´s correction! (helyesbites)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0A0001D002A"
+                  minOccurs="0"
+                  type="tns:Enum_K1030M_0A0001D002A"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Jelölje "T" betűvel, ha a magánszeméllyel kapcsolatosan adatszolgáltatási kötelezettség nem terhelte! / Mark "T" if liability related to private person`s data disclosure is not under obligation! (Csak helyesbítés esetén tölthető ki!) / (Can only be completed in case of correction) (torles)</documentation>
+            </annotation>
+         </element>
+      </all>
+   </complexType>
+   <complexType name="FieldGroup_K1030M_120007_Type">
+      <annotation>
+         <documentation>A rendelkezési jogosultság alapjául szolgáló összeg / Amount base on dispositional right</documentation>
+      </annotation>
+      <all>
+         <element name="Field_0BXXXXC0001AA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Magyarországon letelepedett biztosítóval kötött nyugdíjbiztosítási szerződés esetén / In case of pension insurance contract with insurance company established in Hungary ([01]A1)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="12"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0BXXXXC0001BA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Számított mező, tartalma kalkulációval (vagy XPath futtatással) kerül meghatározásra. ¦ Devizanem / Currency ([01]B1)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="3"/>
+                  <maxLength value="3"/>
+                  <pattern value="HUF[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0BXXXXC0002AA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Más EGT-államban letelepedett biztosítóval kötött nyugdíjbiztosítási szerződés esetén / In case of pension insurance contract with insurance company established in another EEA Member State ([01]A2)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="12"/>
+                  <pattern value="[0-9]+"/>
+               </restriction>
+            </simpleType>
+         </element>
+         <element name="Field_0BXXXXC0002BA"
+                  minOccurs="0"
+                  type="tns:Enum_K1030M_egyseges_devizanem_1"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>Devizanem / Currency ([01]B2)</documentation>
+            </annotation>
+         </element>
+         <element name="Field_0BXXXXC0003AA"
+                  minOccurs="0"
+                  meta:metaType="FieldMetaType">
+            <annotation>
+               <documentation>A nyugdíjbiztosítási szerződés egyedi azonosító száma (szerződésszám) / The unique identification number of the pension insurance contract ([01]A3)</documentation>
+            </annotation>
+            <simpleType>
+               <restriction base="string">
+                  <minLength value="1"/>
+                  <maxLength value="50"/>
+                  <pattern value="[\P{C}]*[^\s][\P{C}]*"/>
+               </restriction>
+            </simpleType>
+         </element>
+      </all>
+   </complexType>
+</schema>
